@@ -1,0 +1,7 @@
+# Main process dependencies
+# Install with: pip install -r requirements.txt
+
+anthropic>=0.45.0
+aiogram>=3.7.0
+python-dotenv>=1.0.0
+aiofiles>=23.0.0

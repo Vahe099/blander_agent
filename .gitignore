@@ -1,0 +1,28 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Sessions (runtime data)
+sessions/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
